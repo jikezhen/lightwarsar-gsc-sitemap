@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://jikezhen.github.io/lightwarsar-gsc-sitemap/sitemap.xml
+Sitemap: https://jikezhen.github.io/lightwarsar-gsc-sitemap/sitemap-gsc.xml
